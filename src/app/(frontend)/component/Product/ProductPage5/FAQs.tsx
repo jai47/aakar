@@ -9,117 +9,126 @@ type FAQ = {
   answer: string
 }
 
-const dermatologistFaqs: FAQ[] =  [
+const dermatologistFaqs: FAQ[] = [
   {
     id: 1,
-    question: 'What differentiates Exosignal Hair from conventional mesotherapy or PRP?',
+    question: 'What differentiates Exo V Slim from conventional lipolytic treatments?',
     answer:
-      'Exosignal Hair utilises synthetic exosome technology combined with PDRN and peptides, offering targeted cellular signalling and consistent formulation compared to biological therapies.',
+      'It uses synthetic exosomal delivery to enhance targeted action and protect active ingredients.',
   },
   {
     id: 2,
-    question: 'Can Exosignal Hair be combined with other hair loss treatments?',
+    question: 'What is the role of Slim-Size Complex?',
     answer:
-      'Yes, it can be safely combined with treatments such as PRP, mesotherapy, or topical therapies depending on clinical assessment.',
+      'Slim-Size Complex focuses on reducing adipocyte volume for localised slimming.',
   },
   {
     id: 3,
-    question: 'Is Exosignal Hair suitable for advanced alopecia?',
+    question: 'How does Lipo-Break Complex work?',
     answer:
-      'It may support scalp health and follicular stimulation, but suitability depends on the stage of alopecia and clinical evaluation.',
+      'It helps reduce the number of adipocytes through adipocytolytic and metabolic stimulation.',
   },
   {
     id: 4,
-    question: 'What role does PDRN play in this formulation?',
+    question: 'Is the system safe for repeated use?',
     answer:
-      'PDRN promotes tissue repair, improves microcirculation, and enhances regenerative signalling within the scalp.',
+      'Yes, when used as per protocol, it demonstrates a favourable safety profile.',
   },
   {
     id: 5,
-    question: 'Are the exosomes human or animal derived?',
+    question: 'Does Exo V Slim stimulate systemic fat metabolism?',
     answer:
-      'The formulation uses synthetic exosome technology, ensuring consistency, safety, and controlled cellular signalling.',
+      '/No, its action is localised to the treated areas.',
   },
   {
     id: 6,
-    question: 'What is the safety profile of Exosignal Hair?',
+    question: 'What is the purpose of the Ice-Draining Matrix?',
     answer:
-      'When used by trained professionals as per protocol, Exosignal Hair demonstrates a favourable safety profile.',
+      'It provides cryo-draining, toning, and immediate tightening effects post-treatment.',
   },
   {
     id: 7,
-    question: 'Can it be used post–hair transplant?',
+    question: '/Can it be used post-liposuction or other body procedures?',
     answer:
-      'Yes, it can be incorporated into post-transplant care to support scalp recovery and follicular health.',
+      'Yes, it may be incorporated into post-procedure contour optimisation plans.',
   },
   {
     id: 8,
-    question: 'How should maintenance therapy be planned?',
+    question: 'Is patient preparation required?',
     answer:
-      'Maintenance sessions are typically recommended every 2 months, depending on patient response and clinical goals.',
+      'No special preparation is required beyond routine clinical assessment.',
   },
   {
     id: 9,
-    question: 'Is special patient preparation required before treatment?',
+    question: 'Can Exo V Slim be used year-round?',
     answer:
-      'No specific preparation is required beyond routine scalp assessment and medical history evaluation.',
+      'Yes, seasonal use depends on patient lifestyle and professional discretion.',
+  },
+  {
+    id: 10,
+    question: 'QDoes Exo V Slim replace device-based body contouring?',
+    answer:
+      'It complements device-based treatments by enhancing local metabolic and contouring effects.',
   },
 ]
 
-const patientFaqs: FAQ[] =  [
+const patientFaqs: FAQ[] = [
   {
     id: 1,
-    question: 'What is Exosignal Hair used for?',
+    question: 'What is Exo V Slim System used for?',
     answer:
-      'Exosignal Hair is used to support scalp regeneration, reduce hair fall, and improve overall hair density by enhancing follicular activity and scalp health.',
+      'Exo V Slim System is used for non-surgical reduction of localised fat and body contour improvement.',
   },
   {
     id: 2,
-    question: 'Who is an ideal candidate for Exosignal Hair treatment?',
+    question: 'Is Exo V Slim a weight-loss treatment?',
     answer:
-      'Individuals experiencing early to moderate hair thinning, increased hair fall, or scalp imbalance may benefit from Exosignal Hair when assessed by a qualified professional.',
+      'No, it is a body contouring treatment designed for targeted fat reduction, not overall weight loss.',
   },
   {
     id: 3,
-    question: 'Is Exosignal Hair a surgical treatment?',
-    answer:
-      'No, Exosignal Hair is a non-surgical therapy performed in a clinical setting.',
+    question: 'Which body areas can be treated?',
+    answer: 'Common areas include abdomen, flanks, thighs, arms, and other localised fat zones.',
   },
   {
     id: 4,
-    question: 'How many sessions are required?',
+    question: 'Is the treatment invasive?',
     answer:
-      'A minimum of 4–6 sessions is generally recommended, followed by maintenance sessions every 2 months or as advised by the physician',
+      'No, Exo V Slim is a non-surgical, professional body treatment.',
   },
   {
     id: 5,
-    question: 'Can Exosignal Hair be used for both men and women?',
-    answer:
-      'Yes, Exosignal Hair is suitable for both male and female patients.',
+    question: 'Is the procedure painful?',
+    answer: 'The procedure is generally well tolerated. Sensations may vary depending on the treated area.',
   },
   {
     id: 6,
     question: 'When will results be visible?',
     answer:
-      'Initial reduction in hair fall may be noticed within a few sessions, while visible improvement in hair quality and density develops gradually over time.',
+      'Some effects may be noticeable early, with progressive improvement over subsequent sessions.',
   },
   {
     id: 7,
-    question: 'Are there any side effects?',
-    answer:
-      'There no side effects to this treatment procedure.',
+    question: 'Is there any downtime?',
+    answer: 'Downtime is minimal, allowing patients to resume daily activities shortly after treatment.',
   },
   {
     id: 8,
-    question: 'Is there any downtime after the treatment?',
+    question: 'How many sessions are required?',
     answer:
-      'Downtime is minimal, and most patients can resume routine activities shortly after the procedure.',
+      'The number of sessions depends on the treatment area, fat volume, and clinical goals.',
   },
   {
     id: 9,
-    question: 'Can Exosignal Hair prevent future hair loss?',
+    question: 'Can Exo V Slim be combined with other body treatments?',
     answer:
-      'Exosignal Hair helps improve follicular health and scalp conditions but does not replace long-term medical management of progressive hair loss conditions.',
+      'Yes, it may be combined with other non-invasive body contouring modalities as advised.',
+  },
+  {
+    id: 10,
+    question: 'Are results permanent?',
+    answer:
+      'Results can be long-lasting when supported by a healthy lifestyle and maintenance sessions.',
   },
 ]
 

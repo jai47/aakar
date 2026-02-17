@@ -9,117 +9,126 @@ type FAQ = {
   answer: string
 }
 
-const dermatologistFaqs: FAQ[] =  [
+const dermatologistFaqs: FAQ[] = [
   {
     id: 1,
-    question: 'What differentiates Exosignal Hair from conventional mesotherapy or PRP?',
+    question: 'What role does biocellulose play in Exocell Mask?',
     answer:
-      'Exosignal Hair utilises synthetic exosome technology combined with PDRN and peptides, offering targeted cellular signalling and consistent formulation compared to biological therapies.',
+      'It provides superior adhesion and uniform delivery of actives.',
   },
   {
     id: 2,
-    question: 'Can Exosignal Hair be combined with other hair loss treatments?',
+    question: 'How do synthetic exosomes enhance performance?',
     answer:
-      'Yes, it can be safely combined with treatments such as PRP, mesotherapy, or topical therapies depending on clinical assessment.',
+      'They support effective transdermal conveyance without immune stimulation.',
   },
   {
     id: 3,
-    question: 'Is Exosignal Hair suitable for advanced alopecia?',
+    question: 'Is Exocell Mask suitable post-needling?',
     answer:
-      'It may support scalp health and follicular stimulation, but suitability depends on the stage of alopecia and clinical evaluation.',
+      'Yes, it is designed to enhance outcomes following microneedling procedures.',
   },
   {
     id: 4,
-    question: 'What role does PDRN play in this formulation?',
+    question: 'Does the mask occlude the skin excessively?',
     answer:
-      'PDRN promotes tissue repair, improves microcirculation, and enhances regenerative signalling within the scalp.',
+      'No, the biocellulose matrix balances occlusion with breathability.',
   },
   {
     id: 5,
-    question: 'Are the exosomes human or animal derived?',
+    question: 'Can Exocell Mask be used on compromised skin?',
     answer:
-      'The formulation uses synthetic exosome technology, ensuring consistency, safety, and controlled cellular signalling.',
+      'Yes, under professional supervision, it supports regeneration and protection.',
   },
   {
     id: 6,
-    question: 'What is the safety profile of Exosignal Hair?',
+    question: 'What is the function of Hexapeptide-8?',
     answer:
-      'When used by trained professionals as per protocol, Exosignal Hair demonstrates a favourable safety profile.',
+      'It contributes to a lifting and smoothing effect.',
   },
   {
     id: 7,
-    question: 'Can it be used post–hair transplant?',
+    question: 'Are preservatives or fragrances present?',
     answer:
-      'Yes, it can be incorporated into post-transplant care to support scalp recovery and follicular health.',
+      'The formulation focuses on functional actives; sensitivity assessment is advised.',
   },
   {
     id: 8,
-    question: 'How should maintenance therapy be planned?',
+    question: 'Is repeated use safe?',
     answer:
-      'Maintenance sessions are typically recommended every 2 months, depending on patient response and clinical goals.',
+      'Yes, when used as per recommended protocols.',
   },
   {
     id: 9,
-    question: 'Is special patient preparation required before treatment?',
+    question: 'Can it replace post-procedure creams?',
     answer:
-      'No specific preparation is required beyond routine scalp assessment and medical history evaluation.',
+      'It complements post-procedure care but does not replace prescribed treatments.',
+  },
+  {
+    id: 10,
+    question: 'QIs Exocell Mask suitable year-round?',
+    answer:
+      'Yes, usage depends on skin condition and clinical judgment.',
   },
 ]
 
-const patientFaqs: FAQ[] =  [
+const patientFaqs: FAQ[] = [
   {
     id: 1,
-    question: 'What is Exosignal Hair used for?',
+    question: 'What is Exocell Mask used for?',
     answer:
-      'Exosignal Hair is used to support scalp regeneration, reduce hair fall, and improve overall hair density by enhancing follicular activity and scalp health.',
+      'Exocell Mask is used to hydrate, regenerate, protect, and improve overall skin quality.',
   },
   {
     id: 2,
-    question: 'Who is an ideal candidate for Exosignal Hair treatment?',
+    question: 'What makes Exocell Mask different from regular sheet masks?',
     answer:
-      'Individuals experiencing early to moderate hair thinning, increased hair fall, or scalp imbalance may benefit from Exosignal Hair when assessed by a qualified professional.',
+      'Its biocellulose structure and synthetic exosomes allow deeper conveyance and better skin adhesion.',
   },
   {
     id: 3,
-    question: 'Is Exosignal Hair a surgical treatment?',
-    answer:
-      'No, Exosignal Hair is a non-surgical therapy performed in a clinical setting.',
+    question: 'Is the mask invasive?',
+    answer: 'No, it is a non-invasive professional topical treatment.',
   },
   {
     id: 4,
-    question: 'How many sessions are required?',
+    question: 'Can it be used after aesthetic procedures?',
     answer:
-      'A minimum of 4–6 sessions is generally recommended, followed by maintenance sessions every 2 months or as advised by the physician',
+      'Yes, it is suitable for post-procedure skin recovery and support.',
   },
   {
     id: 5,
-    question: 'Can Exosignal Hair be used for both men and women?',
-    answer:
-      'Yes, Exosignal Hair is suitable for both male and female patients.',
+    question: 'How long should the mask be left on?',
+    answer: 'Application time varies from 30 to 45 minutes, depending on protocol.',
   },
   {
     id: 6,
-    question: 'When will results be visible?',
+    question: 'Is there any downtime after use?',
     answer:
-      'Initial reduction in hair fall may be noticed within a few sessions, while visible improvement in hair quality and density develops gradually over time.',
+      'No downtime is typically required.',
   },
   {
     id: 7,
-    question: 'Are there any side effects?',
-    answer:
-      'There no side effects to this treatment procedure.',
+    question: 'Can it be used on sensitive skin?',
+    answer: 'Suitability depends on individual skin assessment.',
   },
   {
     id: 8,
-    question: 'Is there any downtime after the treatment?',
+    question: 'Should the face be rinsed after removing the mask?',
     answer:
-      'Downtime is minimal, and most patients can resume routine activities shortly after the procedure.',
+      'No, the remaining serum should be gently massaged into the skin.',
   },
   {
     id: 9,
-    question: 'Can Exosignal Hair prevent future hair loss?',
+    question: 'How often can Exocell Mask be used?',
     answer:
-      'Exosignal Hair helps improve follicular health and scalp conditions but does not replace long-term medical management of progressive hair loss conditions.',
+      'Frequency depends on skin condition and professional recommendation.',
+  },
+  {
+    id: 10,
+    question: 'Can it be combined with other treatments?',
+    answer:
+      'Yes, it is commonly used alongside aesthetic procedures and skincare protocols.',
   },
 ]
 

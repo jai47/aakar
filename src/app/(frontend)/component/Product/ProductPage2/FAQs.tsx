@@ -9,118 +9,93 @@ type FAQ = {
   answer: string
 }
 
-const dermatologistFaqs: FAQ[] =  [
+const dermatologistFaqs: FAQ[] = [
   {
     id: 1,
-    question: 'What differentiates Exosignal Hair from conventional mesotherapy or PRP?',
+    question: 'What makes V-Tech System different from conventional skin boosters?',
     answer:
-      'Exosignal Hair utilises synthetic exosome technology combined with PDRN and peptides, offering targeted cellular signalling and consistent formulation compared to biological therapies.',
+      'It uses synthetic exosomes and polynucleotides for controlled, targeted regeneration without immune stimulation.',
   },
   {
     id: 2,
-    question: 'Can Exosignal Hair be combined with other hair loss treatments?',
+    question: 'Are the exosomes biologically derived?',
     answer:
-      'Yes, it can be safely combined with treatments such as PRP, mesotherapy, or topical therapies depending on clinical assessment.',
+      'No, the system contains synthetic exosomes, ensuring safety, consistency, and zero disease transmission risk.',
   },
   {
     id: 3,
-    question: 'Is Exosignal Hair suitable for advanced alopecia?',
+    question: 'What role do polynucleotides play?',
     answer:
-      'It may support scalp health and follicular stimulation, but suitability depends on the stage of alopecia and clinical evaluation.',
+      'Polynucleotides support tissue repair, hydration, and improvement in skin structure.',
   },
   {
     id: 4,
-    question: 'What role does PDRN play in this formulation?',
+    question: 'Can V-Tech System be used post-procedure?',
     answer:
-      'PDRN promotes tissue repair, improves microcirculation, and enhances regenerative signalling within the scalp.',
+      'Yes, it is suitable for supporting skin recovery following aesthetic procedures.',
   },
   {
     id: 5,
-    question: 'Are the exosomes human or animal derived?',
+    question: 'Is the system safe for repeated use?',
     answer:
-      'The formulation uses synthetic exosome technology, ensuring consistency, safety, and controlled cellular signalling.',
+      'Yes, when used as per protocol, it demonstrates a favourable safety profile.',
   },
   {
     id: 6,
-    question: 'What is the safety profile of Exosignal Hair?',
+    question: 'Does it stimulate the immune system?',
     answer:
-      'When used by trained professionals as per protocol, Exosignal Hair demonstrates a favourable safety profile.',
+      'No, the formulation is designed to avoid immune overstimulation.',
   },
   {
     id: 7,
-    question: 'Can it be used post–hair transplant?',
+    question: 'Is special patient preparation required?',
     answer:
-      'Yes, it can be incorporated into post-transplant care to support scalp recovery and follicular health.',
+      'No special preparation is required beyond standard skin evaluation.',
   },
-  {
-    id: 8,
-    question: 'How should maintenance therapy be planned?',
-    answer:
-      'Maintenance sessions are typically recommended every 2 months, depending on patient response and clinical goals.',
-  },
-  {
-    id: 9,
-    question: 'Is special patient preparation required before treatment?',
-    answer:
-      'No specific preparation is required beyond routine scalp assessment and medical history evaluation.',
-  },
+ 
 ]
 
-const patientFaqs: FAQ[] =  [
+const patientFaqs: FAQ[] = [
   {
     id: 1,
-    question: 'What is Exosignal Hair used for?',
+    question: 'What is V-Tech System used for?',
     answer:
-      'Exosignal Hair is used to support scalp regeneration, reduce hair fall, and improve overall hair density by enhancing follicular activity and scalp health.',
+      'V-Tech System is used to improve skin quality, firmness, hydration, and overall rejuvenation through advanced regenerative actives.',
   },
   {
     id: 2,
-    question: 'Who is an ideal candidate for Exosignal Hair treatment?',
+    question: 'Is the treatment invasive?',
     answer:
-      'Individuals experiencing early to moderate hair thinning, increased hair fall, or scalp imbalance may benefit from Exosignal Hair when assessed by a qualified professional.',
+      'No, it is a non-surgical, professional skin treatment system.',
   },
   {
     id: 3,
-    question: 'Is Exosignal Hair a surgical treatment?',
-    answer:
-      'No, Exosignal Hair is a non-surgical therapy performed in a clinical setting.',
+    question: 'When are results visible?',
+    answer: 'Skin hydration and radiance are often visible from the first session, with progressive improvement over time.',
   },
   {
     id: 4,
-    question: 'How many sessions are required?',
+    question: 'Is there any downtime?',
     answer:
-      'A minimum of 4–6 sessions is generally recommended, followed by maintenance sessions every 2 months or as advised by the physician',
+      'Downtime is minimal, allowing patients to resume routine activities shortly after treatment.',
   },
   {
     id: 5,
-    question: 'Can Exosignal Hair be used for both men and women?',
-    answer:
-      'Yes, Exosignal Hair is suitable for both male and female patients.',
+    question: 'Is V-Tech System suitable for all skin types?',
+    answer: 'The system is adaptable and can be customised for different skin conditions by a trained professional.',
   },
   {
     id: 6,
-    question: 'When will results be visible?',
+    question: 'How many sessions are required?',
     answer:
-      'Initial reduction in hair fall may be noticed within a few sessions, while visible improvement in hair quality and density develops gradually over time.',
+      'Results may be seen early; maintenance sessions are generally recommended every 2–3 months.',
   },
   {
     id: 7,
-    question: 'Are there any side effects?',
-    answer:
-      'There no side effects to this treatment procedure.',
+    question: 'Can it be combined with other treatments?',
+    answer: 'Yes, it can be incorporated into combination aesthetic treatment plans as advised by the practitioner.',
   },
-  {
-    id: 8,
-    question: 'Is there any downtime after the treatment?',
-    answer:
-      'Downtime is minimal, and most patients can resume routine activities shortly after the procedure.',
-  },
-  {
-    id: 9,
-    question: 'Can Exosignal Hair prevent future hair loss?',
-    answer:
-      'Exosignal Hair helps improve follicular health and scalp conditions but does not replace long-term medical management of progressive hair loss conditions.',
-  },
+ 
 ]
 
 export default function FAQs() {

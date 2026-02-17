@@ -14,30 +14,30 @@ import "swiper/css/navigation";
 const systems = [
   {
     id: 1,
-    title: "Synthetic Exosomal Structure",
+    title: "Biocellulose Matrix (Second Skin Effect)",
     description:
-      "Enhances penetration and maximises the efficacy of active ingredients at the follicular level.",
+      "Ultra-skin-fitting nano-fibre structure ensures uniform contact and comfort across all skin types.",
     image: "/unseen1.png",
   },
   {
     id: 2,
-    title: "PDRN & High Molecular Weight Hyaluronic Acid",
+    title: "Epidermal Adhesion Technology",
     description:
-      "Stimulates follicular bulb cells, supports tissue regeneration, and reduces scalp inflammation.",
+      "Perfect adhesion enhances penetration and effectiveness of active ingredients.",
     image: "/unseen2.png",
   },
   {
     id: 3,
-    title: "Biomimetic Peptides (8-peptide complex)",
+    title: "Synthetic Exosomal Structure",
     description:
-      "Includes Copper Tripeptide-1 and Oligopeptide-20 to promote follicular strength and scalp stimulation.",
+      "Facilitates effective transdermal conveyance of actives to support regeneration.",
     image: "/unseen3.png",
   },
   {
     id: 4,
-    title: "Apple-Derived Plant Stem Cells",
+    title: "Deep Conveyance Advantage",
     description:
-      "Optimise cellular metabolism and energy processes, improving overall scalp vitality.",
+      "Unlike conventional masks that act mainly on the surface, Exocell Mask supports deeper delivery.",
     image: "/unseen1.png",
   },
 ];

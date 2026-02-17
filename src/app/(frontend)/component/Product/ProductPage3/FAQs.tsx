@@ -9,118 +9,105 @@ type FAQ = {
   answer: string
 }
 
-const dermatologistFaqs: FAQ[] =  [
+const dermatologistFaqs: FAQ[] = [
   {
     id: 1,
-    question: 'What differentiates Exosignal Hair from conventional mesotherapy or PRP?',
+    question: 'What makes V Carbon System different from conventional carbon peels?',
     answer:
-      'Exosignal Hair utilises synthetic exosome technology combined with PDRN and peptides, offering targeted cellular signalling and consistent formulation compared to biological therapies.',
+      'It combines an occlusive carbon film with Gabellina™, enhancing permeability and targeted skin tightening.',
   },
   {
     id: 2,
-    question: 'Can Exosignal Hair be combined with other hair loss treatments?',
+    question: 'How does Gabellina™ contribute to the treatment outcome?',
     answer:
-      'Yes, it can be safely combined with treatments such as PRP, mesotherapy, or topical therapies depending on clinical assessment.',
+      'Gabellina™ provides a tightening effect and supports skin texture improvement through biomimetic action.',
   },
   {
     id: 3,
-    question: 'Is Exosignal Hair suitable for advanced alopecia?',
+    question: 'Can the treatment intensity be customised?',
     answer:
-      'It may support scalp health and follicular stimulation, but suitability depends on the stage of alopecia and clinical evaluation.',
+      'Yes, the system is adjustable based on skin type, sensitivity, and clinical objectives.',
   },
   {
     id: 4,
-    question: 'What role does PDRN play in this formulation?',
+    question: '. Is V Carbon System suitable for sensitive skin?',
     answer:
-      'PDRN promotes tissue repair, improves microcirculation, and enhances regenerative signalling within the scalp.',
+      'It may be used with caution on sensitive skin after proper assessment and protocol adjustment.',
   },
   {
     id: 5,
-    question: 'Are the exosomes human or animal derived?',
+    question: 'Is the system safe for repeated use?',
     answer:
-      'The formulation uses synthetic exosome technology, ensuring consistency, safety, and controlled cellular signalling.',
+      'Yes, when used according to recommended protocols, it demonstrates a favourable safety profile.',
   },
   {
     id: 6,
-    question: 'What is the safety profile of Exosignal Hair?',
+    question: 'Can it be used alongside laser or device-based treatments?',
     answer:
-      'When used by trained professionals as per protocol, Exosignal Hair demonstrates a favourable safety profile.',
+      'Yes, it can be incorporated into combined treatment plans depending on clinical judgment.',
   },
   {
     id: 7,
-    question: 'Can it be used post–hair transplant?',
+    question: 'What post-procedure care is advised?',
     answer:
-      'Yes, it can be incorporated into post-transplant care to support scalp recovery and follicular health.',
+      'Basic skin protection and hydration are recommended following treatment.',
   },
   {
     id: 8,
-    question: 'How should maintenance therapy be planned?',
+    question: 'Is special patient preparation required?',
     answer:
-      'Maintenance sessions are typically recommended every 2 months, depending on patient response and clinical goals.',
+      'No special preparation is required beyond routine skin evaluation.',
   },
-  {
-    id: 9,
-    question: 'Is special patient preparation required before treatment?',
-    answer:
-      'No specific preparation is required beyond routine scalp assessment and medical history evaluation.',
-  },
+  
 ]
 
-const patientFaqs: FAQ[] =  [
+const patientFaqs: FAQ[] = [
   {
     id: 1,
-    question: 'What is Exosignal Hair used for?',
+    question: 'What is V Carbon System used for?',
     answer:
-      'Exosignal Hair is used to support scalp regeneration, reduce hair fall, and improve overall hair density by enhancing follicular activity and scalp health.',
+      'V Carbon System is used to improve skin texture, clarity, and tone through detoxification and controlled exfoliation.',
   },
   {
     id: 2,
-    question: 'Who is an ideal candidate for Exosignal Hair treatment?',
+    question: 'Is the treatment invasive?',
     answer:
-      'Individuals experiencing early to moderate hair thinning, increased hair fall, or scalp imbalance may benefit from Exosignal Hair when assessed by a qualified professional.',
+      'No, it is a non-invasive topical peeling system performed in a clinical or aesthetic setting.',
   },
   {
     id: 3,
-    question: 'Is Exosignal Hair a surgical treatment?',
-    answer:
-      'No, Exosignal Hair is a non-surgical therapy performed in a clinical setting.',
+    question: 'Is there any downtime after the procedure?',
+    answer: 'Downtime is minimal, and patients can usually resume routine activities shortly after treatment.',
   },
   {
     id: 4,
-    question: 'How many sessions are required?',
+    question: 'How many sessions are recommended?',
     answer:
-      'A minimum of 4–6 sessions is generally recommended, followed by maintenance sessions every 2 months or as advised by the physician',
+      'The number of sessions depends on skin condition and treatment goals. Multiple sessions may enhance results.',
   },
   {
     id: 5,
-    question: 'Can Exosignal Hair be used for both men and women?',
-    answer:
-      'Yes, Exosignal Hair is suitable for both male and female patients.',
+    question: 'Is it suitable for all skin types?',
+    answer: 'The system is adjustable and can be tailored to different skin types under professional supervision.',
   },
   {
     id: 6,
-    question: 'When will results be visible?',
+    question: 'When are results visible?',
     answer:
-      'Initial reduction in hair fall may be noticed within a few sessions, while visible improvement in hair quality and density develops gradually over time.',
+      'Skin brightness and smoothness are often noticeable immediately after the session.',
   },
   {
     id: 7,
-    question: 'Are there any side effects?',
-    answer:
-      'There no side effects to this treatment procedure.',
+    question: 'Does the treatment cause peeling?',
+    answer: 'Mild exfoliation may occur, depending on skin sensitivity and treatment intensity.',
   },
   {
     id: 8,
-    question: 'Is there any downtime after the treatment?',
+    question: 'Can it be combined with other aesthetic treatments?',
     answer:
-      'Downtime is minimal, and most patients can resume routine activities shortly after the procedure.',
+      'Yes, it may be combined with other non-invasive skin treatments as advised by a professional.',
   },
-  {
-    id: 9,
-    question: 'Can Exosignal Hair prevent future hair loss?',
-    answer:
-      'Exosignal Hair helps improve follicular health and scalp conditions but does not replace long-term medical management of progressive hair loss conditions.',
-  },
+ 
 ]
 
 export default function FAQs() {

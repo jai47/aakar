@@ -14,30 +14,30 @@ import "swiper/css/navigation";
 const systems = [
   {
     id: 1,
-    title: "Synthetic Exosomal Structure",
+    title: "Synthetic Exosomal Complex",
     description:
-      "Enhances penetration and maximises the efficacy of active ingredients at the follicular level.",
+      "Promotes penetration of active ingredients, supporting productive cellular functionality.",
     image: "/unseen1.png",
   },
   {
     id: 2,
-    title: "PDRN & High Molecular Weight Hyaluronic Acid",
+    title: "Nano-Precision Delivery",
     description:
-      "Stimulates follicular bulb cells, supports tissue regeneration, and reduces scalp inflammation.",
+      "Ensures controlled conveyance of actives to support extracellular matrix activity.",
     image: "/unseen2.png",
   },
   {
     id: 3,
-    title: "Biomimetic Peptides (8-peptide complex)",
+    title: "Biorestructuring Action",
     description:
-      "Includes Copper Tripeptide-1 and Oligopeptide-20 to promote follicular strength and scalp stimulation.",
+      "Supports skin firmness, hydration balance, and surface comfort.",
     image: "/unseen3.png",
   },
   {
     id: 4,
-    title: "Apple-Derived Plant Stem Cells",
+    title: "Anti-Ageing Support",
     description:
-      "Optimise cellular metabolism and energy processes, improving overall scalp vitality.",
+      "Clinically tested peptide activity combined with colloidal gold shows efficacy within hours.",
     image: "/unseen1.png",
   },
 ];

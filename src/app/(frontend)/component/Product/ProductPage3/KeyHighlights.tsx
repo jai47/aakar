@@ -6,22 +6,22 @@ const highlights = [
   {
     id: 1,
     icon: "/Product-icon1.png",
-    text: "India’s First Synthetic Exosome Hair Therapy powered by PDRN, Biomimetic Peptides and apple derived stem cell technology",
+    text: "First cosmetic carbon peeling system with Activated Charcoal Powder & Gabellina™",
   },
   {
     id: 2,
     icon: "/Product-icon2.png",
-    text: "Clinically designed to reduce hair fall and strengthen weak hair follicles",
+    text: "Creates an occlusive carbon film to enhance penetration of active ingredients",
   },
   {
     id: 3,
     icon: "/Product-icon3.png",
-    text: "Stimulates scalp regeneration and hair growth by improving the capillary environment",
+    text: "Creates an occlusive carbon film to enhance penetration of active ingredients",
   },
   {
     id: 4,
     icon: "/Product-icon4.png",
-    text: "Normalizes scalp physiology by reducing inflammation, itching, and excess sebum secretion.",
+    text: "Safe, adjustable, and efficient system for multiple skin concerns",
   },
 ];
 

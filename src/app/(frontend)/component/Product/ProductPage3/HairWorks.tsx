@@ -14,30 +14,30 @@ import "swiper/css/navigation";
 const systems = [
   {
     id: 1,
-    title: "Synthetic Exosomal Structure",
+    title: "Occlusive Carbon Film",
     description:
-      "Enhances penetration and maximises the efficacy of active ingredients at the follicular level.",
+      "Activated charcoal forms a uniform film that enhances ingredient penetration, detoxifies the skin, and supports cell turnover.",
     image: "/unseen1.png",
   },
   {
     id: 2,
-    title: "PDRN & High Molecular Weight Hyaluronic Acid",
+    title: "Activated Charcoal Powder",
     description:
-      "Stimulates follicular bulb cells, supports tissue regeneration, and reduces scalp inflammation.",
+      "Helps absorb impurities, excess sebum, and environmental pollutants, improving skin clarity.",
     image: "/unseen2.png",
   },
   {
     id: 3,
-    title: "Biomimetic Peptides (8-peptide complex)",
+    title: "Gabellina™",
     description:
-      "Includes Copper Tripeptide-1 and Oligopeptide-20 to promote follicular strength and scalp stimulation.",
+      "An innovative molecular complex composed of Gamma Amino Butyric Acid (GABA) and a biomimetic polypeptide, designed to provide a tightening effect and improve skin texture.",
     image: "/unseen3.png",
   },
   {
     id: 4,
-    title: "Apple-Derived Plant Stem Cells",
+    title: "Enhanced Skin Permeability",
     description:
-      "Optimise cellular metabolism and energy processes, improving overall scalp vitality.",
+      "The carbon film increases permeability, allowing active molecules to penetrate more effectively.",
     image: "/unseen1.png",
   },
 ];

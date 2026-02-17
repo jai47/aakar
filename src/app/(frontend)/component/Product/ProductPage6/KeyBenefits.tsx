@@ -14,22 +14,27 @@ const KeyBenefits: React.FC = () => {
   const pillars: PillarItem[] = [
     {
       id: 1,
-      title: 'Helps reduce hair loss',
+      title: 'Enhances skin lifting and biorestructuring',
       icon: <img src="/p1.png" alt="Sovereign AI" className="w-6 h-6" />,
     },
     {
       id: 2,
-      title: 'strengthens follicles',
+      title: 'Supports extracellular matrix activity',
       icon: <img src="/p3.png" alt="GPU Efficiency" className="w-6 h-6" />,
     },
     {
       id: 3,
-      title: 'improves scalp health',
+      title: 'Restores skin hydrolipidic balance',
       icon: <img src="/p2.png" alt="Multi-Cloud Freedom" className="w-6 h-6" />,
     },
     {
       id: 4,
-      title: 'supports healthy hair growth',
+      title: 'Reduces superficial irritation due to dryness',
+      icon: <img src="/p4.png" alt="Edge Readiness" className="w-6 h-6" />,
+    },
+    {
+      id: 5,
+      title: 'Provides visible anti-ageing support',
       icon: <img src="/p4.png" alt="Edge Readiness" className="w-6 h-6" />,
     },
   ]

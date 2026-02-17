@@ -14,30 +14,30 @@ import "swiper/css/navigation";
 const systems = [
   {
     id: 1,
-    title: "Synthetic Exosomal Structure",
+    title: "Triphasic Peeling Technology",
     description:
-      "Enhances penetration and maximises the efficacy of active ingredients at the follicular level.",
+      "A three-phase formulation that delivers sequential and balanced skin action in a single treatment.",
     image: "/unseen1.png",
   },
   {
     id: 2,
-    title: "PDRN & High Molecular Weight Hyaluronic Acid",
+    title: "Hyaluronic Acid – Multiple Molecular Weights",
     description:
-      "Stimulates follicular bulb cells, supports tissue regeneration, and reduces scalp inflammation.",
+      "Different molecular sizes act at varied skin depths to support hydration, renewal, and skin smoothing.",
     image: "/unseen2.png",
   },
   {
     id: 3,
-    title: "Biomimetic Peptides (8-peptide complex)",
+    title: "Gel Transformation System",
     description:
-      "Includes Copper Tripeptide-1 and Oligopeptide-20 to promote follicular strength and scalp stimulation.",
+      "Gel Transformation SystemAfter mixing, the solution converts into a uniform gel, ensuring easy application and even skin coverage.",
     image: "/unseen3.png",
   },
   {
     id: 4,
-    title: "Apple-Derived Plant Stem Cells",
+    title: "Modular Skin Response",
     description:
-      "Optimise cellular metabolism and energy processes, improving overall scalp vitality.",
+      "Ingredients are selected to adapt their action according to the patient’s skin condition and needs.",
     image: "/unseen1.png",
   },
 ];

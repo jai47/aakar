@@ -6,22 +6,22 @@ const highlights = [
   {
     id: 1,
     icon: "/Product-icon1.png",
-    text: "India’s First Synthetic Exosome Hair Therapy powered by PDRN, Biomimetic Peptides and apple derived stem cell technology",
+    text: "Exosomal ultra-intensive gel for lifting and biorestructuring effects",
   },
   {
     id: 2,
     icon: "/Product-icon2.png",
-    text: "Clinically designed to reduce hair fall and strengthen weak hair follicles",
+    text: "Synthetic exosomal complex enhances penetration of active ingredients",
   },
   {
     id: 3,
     icon: "/Product-icon3.png",
-    text: "Stimulates scalp regeneration and hair growth by improving the capillary environment",
+    text: "Nano-precision delivery system to support skin matrix restoration",
   },
   {
     id: 4,
     icon: "/Product-icon4.png",
-    text: "Normalizes scalp physiology by reducing inflammation, itching, and excess sebum secretion.",
+    text: "Formulated with colloidal gold, peptides, and polynucleotides for anti-ageing support",
   },
 ];
 

@@ -9,12 +9,12 @@ type Indication = {
 };
 
 const indications: Indication[] = [
-    { id: 1, label: "Androgenetic alopecia (early to moderate stages)" },
-    { id: 2, label: "Diffuse hair fall" },
-    { id: 3, label: "Weak, thinning hair" },
-    { id: 4, label: "Scalp inflammation, itching, and redness" },
-    { id: 5, label: "Excess sebum production touch" },
-    { id: 6, label: "Post-hair transplant scalp recovery" },
+    { id: 1, label: "Localised fat deposits" },
+    { id: 2, label: "Body contour irregularities" },
+    { id: 3, label: "Resistant fat pockets" },
+    { id: 4, label: "Skin laxity in treated areas" },
+    { id: 5, label: "Need for non-invasive body slimming" },
+    { id: 6, label: "Silhouette enhancement" },
 ];
 
 export default function Indications() {

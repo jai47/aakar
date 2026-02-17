@@ -12,114 +12,126 @@ type FAQ = {
 const dermatologistFaqs: FAQ[] =  [
   {
     id: 1,
-    question: 'What differentiates Exosignal Hair from conventional mesotherapy or PRP?',
+    question: 'What differentiates Exotech Gel from standard cosmetic gels?',
     answer:
-      'Exosignal Hair utilises synthetic exosome technology combined with PDRN and peptides, offering targeted cellular signalling and consistent formulation compared to biological therapies.',
+      'It uses synthetic exosomal delivery to enhance penetration and activity of actives.',
   },
   {
     id: 2,
-    question: 'Can Exosignal Hair be combined with other hair loss treatments?',
+    question: 'What role does colloidal gold play in the formulation?',
     answer:
-      'Yes, it can be safely combined with treatments such as PRP, mesotherapy, or topical therapies depending on clinical assessment.',
+      'Colloidal gold supports peptide efficacy and contributes to skin vitality.',
   },
   {
     id: 3,
-    question: 'Is Exosignal Hair suitable for advanced alopecia?',
+    question: 'Are the exosomes biologically derived?',
     answer:
-      'It may support scalp health and follicular stimulation, but suitability depends on the stage of alopecia and clinical evaluation.',
+      'No, the formulation contains synthetic exosomal structures, ensuring safety and consistency.',
   },
   {
     id: 4,
-    question: 'What role does PDRN play in this formulation?',
+    question: 'Does Exotech Gel stimulate the immune system?',
     answer:
-      'PDRN promotes tissue repair, improves microcirculation, and enhances regenerative signalling within the scalp.',
+      'No, the synthetic exosomal system is designed to avoid immune overstimulation.',
   },
   {
     id: 5,
-    question: 'Are the exosomes human or animal derived?',
+    question: 'Can it be used on sensitive skin?',
     answer:
-      'The formulation uses synthetic exosome technology, ensuring consistency, safety, and controlled cellular signalling.',
+      'It may be used with caution after proper skin assessment.',
   },
   {
     id: 6,
-    question: 'What is the safety profile of Exosignal Hair?',
+    question: 'Is the product suitable for post-procedure recovery?',
     answer:
-      'When used by trained professionals as per protocol, Exosignal Hair demonstrates a favourable safety profile.',
+      'Yes, it supports hydration and barrier comfort post-procedure.',
   },
   {
     id: 7,
-    question: 'Can it be used post–hair transplant?',
+    question: 'What is the role of polynucleotides in this gel?',
     answer:
-      'Yes, it can be incorporated into post-transplant care to support scalp recovery and follicular health.',
+      'They support skin structure, hydration, and regenerative processes.',
   },
   {
     id: 8,
-    question: 'How should maintenance therapy be planned?',
+    question: 'Can it be layered with other actives?',
     answer:
-      'Maintenance sessions are typically recommended every 2 months, depending on patient response and clinical goals.',
+      'Layering should be done based on professional protocol planning.',
   },
   {
     id: 9,
-    question: 'Is special patient preparation required before treatment?',
+    question: 'Is repeated use safe?',
     answer:
-      'No specific preparation is required beyond routine scalp assessment and medical history evaluation.',
+      'Yes, when used as per recommended guidelines.',
+  },
+  {
+    id: 10,
+    question: 'QDoes Exotech Gel replace injectable treatments?',
+    answer:
+      'No, it complements injectable and device-based treatments as part of a comprehensive aesthetic plan.',
   },
 ]
 
 const patientFaqs: FAQ[] =  [
   {
     id: 1,
-    question: 'What is Exosignal Hair used for?',
+    question: 'What is Exotech Gel used for?',
     answer:
-      'Exosignal Hair is used to support scalp regeneration, reduce hair fall, and improve overall hair density by enhancing follicular activity and scalp health.',
+      'Exotech Gel is used to support skin lifting, biorestructuring, hydration, and anti-ageing effects.',
   },
   {
     id: 2,
-    question: 'Who is an ideal candidate for Exosignal Hair treatment?',
+    question: 'Is Exotech Gel a medical injectable?',
     answer:
-      'Individuals experiencing early to moderate hair thinning, increased hair fall, or scalp imbalance may benefit from Exosignal Hair when assessed by a qualified professional.',
+      'No, it is a professional topical gel formulation.',
   },
   {
     id: 3,
-    question: 'Is Exosignal Hair a surgical treatment?',
+    question: 'Is the gel suitable for all skin types?',
     answer:
-      'No, Exosignal Hair is a non-surgical therapy performed in a clinical setting.',
+      'Suitability depends on individual skin assessment and professional judgment.',
   },
   {
     id: 4,
-    question: 'How many sessions are required?',
+    question: 'Does Exotech Gel provide instant results?',
     answer:
-      'A minimum of 4–6 sessions is generally recommended, followed by maintenance sessions every 2 months or as advised by the physician',
+      'Some effects such as hydration and comfort may be noticeable early, with progressive results over time.',
   },
   {
     id: 5,
-    question: 'Can Exosignal Hair be used for both men and women?',
+    question: 'Is there any downtime after application?',
     answer:
-      'Yes, Exosignal Hair is suitable for both male and female patients.',
+      'No downtime is typically required.',
   },
   {
     id: 6,
-    question: 'When will results be visible?',
+    question: 'Can it be used after aesthetic procedures?',
     answer:
-      'Initial reduction in hair fall may be noticed within a few sessions, while visible improvement in hair quality and density develops gradually over time.',
+      'Yes, it may be incorporated into post-procedure skin care protocols as advised.',
   },
   {
     id: 7,
-    question: 'Are there any side effects?',
+    question: 'How often can Exotech Gel be applied?',
     answer:
-      'There no side effects to this treatment procedure.',
+      'Frequency depends on the treatment protocol and skin condition.',
   },
   {
     id: 8,
-    question: 'Is there any downtime after the treatment?',
+    question: 'Does it cause peeling or irritation?',
     answer:
-      'Downtime is minimal, and most patients can resume routine activities shortly after the procedure.',
+      'The formulation is designed to reduce superficial irritation related to dryness and itching.',
   },
   {
     id: 9,
-    question: 'Can Exosignal Hair prevent future hair loss?',
+    question: 'Can it be combined with other skincare treatments?',
     answer:
-      'Exosignal Hair helps improve follicular health and scalp conditions but does not replace long-term medical management of progressive hair loss conditions.',
+      'Yes, it can be used alongside other professional aesthetic treatments.',
+  },
+  {
+    id: 10,
+    question: 'QIs Exotech Gel suitable for long-term use?',
+    answer:
+      'Yes, when used as recommended by a professional.',
   },
 ]
 

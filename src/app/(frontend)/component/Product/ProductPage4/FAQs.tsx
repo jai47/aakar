@@ -9,117 +9,128 @@ type FAQ = {
   answer: string
 }
 
-const dermatologistFaqs: FAQ[] =  [
+const dermatologistFaqs: FAQ[] = [
   {
     id: 1,
-    question: 'What differentiates Exosignal Hair from conventional mesotherapy or PRP?',
+    question: 'What makes ZK Face a triphasic peel?',
     answer:
-      'Exosignal Hair utilises synthetic exosome technology combined with PDRN and peptides, offering targeted cellular signalling and consistent formulation compared to biological therapies.',
+      'It consists of three distinct phases that are mixed before application, enabling sequential skin action.',
   },
   {
     id: 2,
-    question: 'Can Exosignal Hair be combined with other hair loss treatments?',
+    question: 'What role does hyaluronic acid play in the formulation?',
     answer:
-      'Yes, it can be safely combined with treatments such as PRP, mesotherapy, or topical therapies depending on clinical assessment.',
+      'Different molecular weights of hyaluronic acid support hydration, skin renewal, and comfort during peeling.',
   },
   {
     id: 3,
-    question: 'Is Exosignal Hair suitable for advanced alopecia?',
+    question: 'How is treatment intensity controlled?',
     answer:
-      'It may support scalp health and follicular stimulation, but suitability depends on the stage of alopecia and clinical evaluation.',
+      'Intensity can be adjusted through application technique, contact time, and patient skin assessment.',
   },
   {
     id: 4,
-    question: 'What role does PDRN play in this formulation?',
+    question: 'Is ZK Face suitable for sensitive skin?',
     answer:
-      'PDRN promotes tissue repair, improves microcirculation, and enhances regenerative signalling within the scalp.',
+      'It may be used cautiously on sensitive skin with appropriate protocol modification.',
   },
   {
     id: 5,
-    question: 'Are the exosomes human or animal derived?',
+    question: 'Can it be used for pigmentation concerns?',
     answer:
-      'The formulation uses synthetic exosome technology, ensuring consistency, safety, and controlled cellular signalling.',
+      'Yes, it helps reduce the appearance of age spots and uneven skin tone.',
   },
   {
     id: 6,
-    question: 'What is the safety profile of Exosignal Hair?',
+    question: 'Is ZK Face safe for repeated sessions?',
     answer:
-      'When used by trained professionals as per protocol, Exosignal Hair demonstrates a favourable safety profile.',
+      'Yes, when used according to recommended protocols, it demonstrates a favourable safety profile.',
   },
   {
     id: 7,
-    question: 'Can it be used post–hair transplant?',
+    question: 'Does the gel format improve application control?',
     answer:
-      'Yes, it can be incorporated into post-transplant care to support scalp recovery and follicular health.',
+      'Yes, the gel consistency allows uniform application and better control during treatment.',
   },
   {
     id: 8,
-    question: 'How should maintenance therapy be planned?',
+    question: 'Can ZK Face be used year-round?',
     answer:
-      'Maintenance sessions are typically recommended every 2 months, depending on patient response and clinical goals.',
+      'Seasonal use depends on patient skin condition, sun exposure, and professional judgment.',
   },
   {
     id: 9,
-    question: 'Is special patient preparation required before treatment?',
+    question: 'Is post-treatment care required?',
     answer:
-      'No specific preparation is required beyond routine scalp assessment and medical history evaluation.',
+      'Basic skin protection, hydration, and sun avoidance are recommended post-procedure.',
+  },
+  {
+    id: 10,
+    question: 'Does ZK Face replace other peeling systems?',
+    answer:
+      'It complements existing peeling options by offering a modular, multi-phase alternative.',
   },
 ]
 
-const patientFaqs: FAQ[] =  [
+const patientFaqs: FAQ[] = [
   {
     id: 1,
-    question: 'What is Exosignal Hair used for?',
+    question: 'What is ZK Face used for?',
     answer:
-      'Exosignal Hair is used to support scalp regeneration, reduce hair fall, and improve overall hair density by enhancing follicular activity and scalp health.',
+      'ZK Face is used to improve skin texture, brightness, clarity, and overall skin quality through a triphasic peeling approach.',
   },
   {
     id: 2,
-    question: 'Who is an ideal candidate for Exosignal Hair treatment?',
+    question: 'How is ZK Face different from traditional chemical peels?',
     answer:
-      'Individuals experiencing early to moderate hair thinning, increased hair fall, or scalp imbalance may benefit from Exosignal Hair when assessed by a qualified professional.',
+      'ZK Face uses a three-phase system that allows balanced, modular action instead of a single aggressive peeling phase.',
   },
   {
     id: 3,
-    question: 'Is Exosignal Hair a surgical treatment?',
+    question: 'Is the treatment painful?',
     answer:
-      'No, Exosignal Hair is a non-surgical therapy performed in a clinical setting.',
+      'Most patients experience mild and temporary sensations, depending on skin sensitivity.',
   },
   {
     id: 4,
-    question: 'How many sessions are required?',
+    question: 'Is there visible peeling after treatment?',
     answer:
-      'A minimum of 4–6 sessions is generally recommended, followed by maintenance sessions every 2 months or as advised by the physician',
+      'Peeling is usually mild and controlled. The extent depends on individual skin response.',
   },
   {
     id: 5,
-    question: 'Can Exosignal Hair be used for both men and women?',
+    question: 'How many sessions are recommended?',
     answer:
-      'Yes, Exosignal Hair is suitable for both male and female patients.',
+      'The number of sessions depends on skin condition and treatment goals, as determined by the professional.',
   },
   {
     id: 6,
-    question: 'When will results be visible?',
+    question: 'Is there downtime after the procedure?',
     answer:
-      'Initial reduction in hair fall may be noticed within a few sessions, while visible improvement in hair quality and density develops gradually over time.',
+      'Downtime is minimal, allowing patients to return to routine activities shortly after treatment.',
   },
   {
     id: 7,
-    question: 'Are there any side effects?',
+    question: 'Can ZK Face be used on acne-prone skin?',
     answer:
-      'There no side effects to this treatment procedure.',
+      'Yes, it is designed to help cleanse and refine acne-prone skin when professionally applied.',
   },
   {
     id: 8,
-    question: 'Is there any downtime after the treatment?',
+    question: 'When will results be visible?',
     answer:
-      'Downtime is minimal, and most patients can resume routine activities shortly after the procedure.',
+      'Skin smoothness and brightness may be noticeable after the first session, with continued improvement over time.',
   },
   {
     id: 9,
-    question: 'Can Exosignal Hair prevent future hair loss?',
+    question: 'Is ZK Face suitable for all skin types?',
     answer:
-      'Exosignal Hair helps improve follicular health and scalp conditions but does not replace long-term medical management of progressive hair loss conditions.',
+      'Suitability depends on individual assessment and protocol adjustment by the practitioner.',
+  },
+  {
+    id: 10,
+    question: 'Can it be combined with other treatments?',
+    answer: 'Yes, ZK Face may be combined with other professional skin treatments as advised.',
   },
 ]
 

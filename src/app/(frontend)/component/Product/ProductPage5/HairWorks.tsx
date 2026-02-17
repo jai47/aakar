@@ -14,30 +14,30 @@ import "swiper/css/navigation";
 const systems = [
   {
     id: 1,
-    title: "Synthetic Exosomal Structure",
+    title: "Synthetic Exosomal Technology (Super-Exo System)",
     description:
-      "Enhances penetration and maximises the efficacy of active ingredients at the follicular level.",
+      "Ensures protected, targeted delivery of actives near fat cell receptors without systemic overstimulation.",
     image: "/unseen1.png",
   },
   {
     id: 2,
-    title: "PDRN & High Molecular Weight Hyaluronic Acid",
+    title: "Slim-Size Complex",
     description:
-      "Stimulates follicular bulb cells, supports tissue regeneration, and reduces scalp inflammation.",
+      "An innovative peptide blend designed to reduce adipocyte volume and support localised slimming.",
     image: "/unseen2.png",
   },
   {
     id: 3,
-    title: "Biomimetic Peptides (8-peptide complex)",
+    title: "Lipo-Break Complex",
     description:
-      "Includes Copper Tripeptide-1 and Oligopeptide-20 to promote follicular strength and scalp stimulation.",
+      "A combination of adipocytolytic molecules that help reduce the number of adipocytes and stimulate metabolic activity.",
     image: "/unseen3.png",
   },
   {
     id: 4,
-    title: "Apple-Derived Plant Stem Cells",
+    title: "Fast-Complex Gel",
     description:
-      "Optimise cellular metabolism and energy processes, improving overall scalp vitality.",
+      "Provides immediate liporeducing and firming action, enhancing visible contouring results.",
     image: "/unseen1.png",
   },
 ];
