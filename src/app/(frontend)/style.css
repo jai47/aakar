@@ -1,0 +1,99 @@
+    .systems-swiper {
+      position: relative;
+    }
+
+   
+    /* Change this to target your custom class */
+    .systems-scrollbar {
+      position: absolute;
+      bottom: 40px !important; /* Move it up slightly so it's clearly visible */
+      left: 0 !important;
+      width: 90% !important;
+      height: 8px !important; /* Thinner often looks more premium */
+      background: #D9D9D9 !important;
+      border-radius: 9999px;
+      z-index: 10;
+      cursor: pointer;
+    }
+
+    /* Swiper will automatically add this class to the draggable handle inside your div */
+    .systems-scrollbar .swiper-scrollbar-drag {
+      background-color: #050505 !important;
+      border-radius: 999px;
+      height: 100%;
+    }
+@media (max-width: 767px) {
+  .systems-scrollbar {
+    display: none !important;
+  }
+}
+
+    .nav-underline {
+  position: relative;
+}
+
+.nav-underline::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0px;
+  width: 100%;
+  height: 2px;
+  background-color: currentColor;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.4s ease;
+}
+
+.nav-underline:hover::after {
+  transform: scaleX(1);
+}
+.nav-btn-hover {
+  border: 1px solid transparent;
+  transition: border-color 0.3s ease, background-color 0.3s ease, color 0.3s ease;
+}
+.header-nav-btn-hover {
+  border: 1px solid transparent;
+  transition: border-color 0.3s ease, background-color 0.3s ease, color 0.3s ease;
+}
+
+.nav-btn-hover:hover {
+  border-color: #000000;
+  background-color: transparent;
+  color: #000000;
+}
+.header-nav-btn-hover:hover {
+  border-color: #ffffff;
+  background-color: transparent;
+  color: white;
+}
+    .white-nav-underline {
+  position: relative;
+}
+
+.white-nav-underline::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0px;
+  width: 100%;
+  height: 2px;
+  background-color: currentColor;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.4s ease;
+}
+
+.white-nav-underline:hover::after {
+  transform: scaleX(1);
+}
+.white-nav-btn-hover {
+  border: 1px solid transparent;
+  transition: border-color 0.3s ease, background-color 0.3s ease, color 0.3s ease;
+}
+
+.white-nav-btn-hover:hover {
+  border-color: #000000;
+  background-color: transparent;
+  color: #000000!important;
+}

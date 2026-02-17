@@ -1,4 +1,4 @@
-@import 'tailwindcss';
+/* @import 'tailwindcss';
 @import 'tw-animate-css';
 
 @config '../../../tailwind.config.mjs';
@@ -221,4 +221,136 @@ html {
 html[data-theme='dark'],
 html[data-theme='light'] {
   opacity: initial;
+}
+ */
+
+
+/* My global css */
+
+@import url("https://use.typekit.net/gwd6wrf.css");
+@import "tailwindcss";
+@import "swiper/css";
+@import "swiper/css/scrollbar";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+  --icon-color: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #fffff;
+    --foreground: #ffffff;
+    /* Force icons to Black in Dark Mode */
+    --icon-color: #000000;
+    --text-color: #000000;
+  }
+}
+
+.btn-static {
+  /* Set these to whatever color you want the button to ALWAYS be */
+  background-color: #ffffff; 
+  color: #000000; 
+}
+.btn-static:hover {
+  /* Set these to whatever color you want the button to be on hover */
+  background-color: #000000; 
+  color: #ffffff; 
+}
+
+.text-responsive {
+  color: var(--text-color);
+}
+.text-responsive:hover {
+  color: #555555;
+}
+.system-responsive{
+  background-color: #ffffff;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: "acumin-pro";
+}
+.container {
+  max-width: 100%;
+  padding-left: 0.75rem;   /* 8px */
+  padding-right: 0.75rem;
+}
+
+@media (min-width: 640px) {
+  .container {
+    padding-left: 1.5rem;   /* 24px */
+    padding-right: 1.5rem;
+  }
+}
+
+@media (min-width: 768px) {
+  .container {
+    padding-left: 3rem;   /* 48px */
+    padding-right: 3rem;
+  }
+}
+
+@media (min-width: 1280px) {
+  .container {
+    padding-left: 4rem;   /* 64px */
+    padding-right: 4rem;
+  }
+}
+
+@media (min-width: 1536px) {
+  .container {
+    padding-left: 6rem;   /* 96px */
+    padding-right: 6rem;
+  }
+}
+
+.container-bottom {
+  max-width: 100%;
+  padding-bottom: 3rem;
+    padding-top:  3rem;
+}
+
+@media (min-width: 640px) {
+  .container-bottom {
+   padding-bottom: 5rem;
+    padding-top:  5rem;
+  }
+}
+
+@media (min-width: 768px) {
+  .container-bottom {
+   padding-bottom: 5rem;
+    padding-top:  5rem;
+  }
+}
+@media (min-width: 1024px) {
+  .container-bottom {
+   padding-bottom: 5rem;
+    padding-top:  5rem;
+  }
+}
+
+@media (min-width: 1280px) {
+  .container-bottom {
+    padding-bottom: 9.375rem;
+    padding-top:  9.375rem;
+  }
+}
+
+@media (min-width: 1536px) {
+  .container-bottom {
+   padding-bottom: 9.375rem;
+    padding-top: 9.375rem;
+  }
 }
