@@ -86,6 +86,7 @@ const Header = () => {
             <a href="#insights" className=" nav-underline transition-all ">Insights</a>
             <a href="#become-vm" className=" nav-underline transition-all ">Become a VM</a>
             <a href="#about" className=" nav-underline transition-all ">About</a>
+            <a href="#legal" className=" nav-underline transition-all ">Legal</a>
           </div>
 
           {/* Right Side */}
@@ -140,6 +141,7 @@ const Header = () => {
                 <a href="#insights" onClick={() => setIsMobileMenuOpen(false)}>Insights</a>
                 <a href="#become-vm" onClick={() => setIsMobileMenuOpen(false)}>Become a VM</a>
                 <a href="#about" onClick={() => setIsMobileMenuOpen(false)}>About</a>
+                <a href="#legal" onClick={() => setIsMobileMenuOpen(false)}>Legal</a>
 
                 {/* Contact Us inside Hamburger */}
                 <button className="btn-static header-nav-btn-hover flex bg-white text-black px-4 py-2 rounded-lg transition-colors font-medium items-center gap-4.5 cursor-pointer text-sm md:text-[1.25rem] xl:text-[1rem] 2xl:text-[1.25rem]">

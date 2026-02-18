@@ -6,7 +6,7 @@ import { GeistSans } from 'geist/font/sans'
 import React from 'react'
 
 import { AdminBar } from '@/components/AdminBar'
-import Header from './component/HomePage/Header'
+import Trust from "./component/HomePage/Trust";    
 import Footer from './component/HomePage/Footer'
 import { Providers } from '@/providers'
 import { InitTheme } from '@/providers/Theme/InitTheme'
@@ -37,6 +37,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
           {/* <Header /> */}
           {/* <></> */}
           {children}
+          <Trust />
           <Footer />
         </Providers>
       </body>

@@ -35,3 +35,49 @@ const ContactUs = () => {
 };
 
 export default ContactUs;
+
+
+//  <section className="max-w-6xl mx-auto px-6 sm:px-8 lg:px-12 -mt-10 pb-20">
+        // <div className="bg-[#0f1115] border border-gray-800 rounded-2xl shadow-lg p-6 sm:p-8 lg:p-12 space-y-8">
+        //   {/* Intro Paragraph */}
+        //   <p className="leading-relaxed text-sm sm:text-base text-gray-400">
+        //     Our mission is to connect telecom industries with the digital platform that can help
+        //     them to become more productive and successful. At the core of this mission, our
+        //     commitment is to be transparent about the information we gather about you, how it is
+        //     used and with whom it is shared.
+        //   </p>
+
+        //   <p className="leading-relaxed text-sm sm:text-base text-gray-400">
+        //     This Privacy Policy applies when you use our product. We provide our user&apos;s
+        //     selections about the data we gather, use and share as described in this Privacy Policy.
+        //   </p>
+
+        //   {/* Section 1 */}
+        //   <div className="space-y-4">
+        //     <h2 className="text-xl sm:text-2xl font-semibold text-white">1. Introduction</h2>
+
+        //     <p className="leading-relaxed text-sm sm:text-base text-gray-400">
+        //       We are an online platform for a small and big telco. People use our product to find
+        //       valuable insights about the customers and reduce L1/L2 support. Our Privacy Policy
+        //       applies to any user or visitor to our product.
+        //     </p>
+
+        //     <p className="leading-relaxed text-sm sm:text-base text-gray-400">
+        //       This Privacy Policy, including our Cookie Policy, applies to your use of our product.
+        //     </p>
+        //   </div>
+
+        //   {/* Sub Section */}
+        //   <div className="space-y-3">
+        //     <h3 className="text-lg sm:text-xl font-medium text-white">
+        //       1.1 Data Controllers and Contracting Parties
+        //     </h3>
+
+        //     <p className="leading-relaxed text-sm sm:text-base text-gray-400">
+        //       As a Visitor of our products, the usage, collection, and sharing of your data is
+        //       subject to this Privacy Policy and related documents mentioned in this Privacy Policy,
+        //       as well as updates.
+        //     </p>
+        //   </div>
+        // </div>
+//       </section>

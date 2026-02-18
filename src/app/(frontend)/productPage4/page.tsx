@@ -9,7 +9,6 @@ import ProtocolItem from "../component/Product/ProductPage4/ProtocolItem";
 import Specification from "../component/Product/ProductPage4/Specification";
 import KeyBenefits from "../component/Product/ProductPage4/KeyBenefits";
 import FAQs from "../component/Product/ProductPage4/FAQs";
-import Trust from '../component/HomePage/Trust'
 function page() {
   return (
     <>
@@ -22,7 +21,6 @@ function page() {
       <Specification />
       <KeyBenefits/>
       <FAQs />
-      <Trust />
     </>
   )
 }

@@ -4,7 +4,6 @@ import WhiteHeader from "../component/ClinicalIntelligence/WhiteHeader";
 import WhatsInside from "../component/WhitePage/WhatsInside";
 import FindUseful from "../component/WhitePage/FindUseful";
 import WhitePaperPage from "../component/WhitePage/WhitePaperPage";
-import Trust from "../component/HomePage/Trust"
 function page() {
   return (
     <>
@@ -12,7 +11,6 @@ function page() {
       <WhitePaperPage/>
       <WhatsInside/>
       <FindUseful/> 
-      <Trust/>
     </>
   )
 }
