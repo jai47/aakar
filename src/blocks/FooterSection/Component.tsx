@@ -35,6 +35,7 @@ const FooterSection = () => {
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-2 xl:grid-cols-5 gap-8 sm:gap-x-32 md:gap-x-80 lg:gap-18 xl:gap-19.5 2xl:gap-0">
             {/* Brand Column */}
             <div className="sm:col-span-2 md:col-span-2 lg:col-span-4 xl:col-span-1">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src="/footerlogo.png"
                 alt="Logo"

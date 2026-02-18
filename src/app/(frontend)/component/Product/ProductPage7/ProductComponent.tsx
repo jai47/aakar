@@ -1,8 +1,6 @@
 'use client'
 
-import Image from 'next/image'
-
-const highlights = [
+const _highlights = [
   {
     id: 1,
     icon: '/Product-icon1.png',
@@ -36,8 +34,8 @@ export default function ProductComponent() {
 
         {/* Highlights Wrapper */}
         <div className="relative">
-          <div className="flex flex-col xl:flex-row xl:flex-wrap xl:-mx-5 xl:justify-between">            
-             <div className="w-full md:w-1/2 xl:w-[65%] mb-10">
+          <div className="flex flex-col xl:flex-row xl:flex-wrap xl:-mx-5 xl:justify-between">
+            <div className="w-full md:w-1/2 xl:w-[65%] mb-10">
               <h3 className="text-[1.25rem] md:text-[1.5rem] xl:text-[1.8rem] 2xl:text-[2rem] leading-[2.6rem] font-semibold mb-4 md:mb-8">
                 Ingredients with Hydrating & Bio-Regenerating Action
               </h3>
@@ -57,8 +55,7 @@ export default function ProductComponent() {
               </ul>
             </div>
 
-             <div className="w-full md:w-1/2 xl:w-[35%] mb-10">
-
+            <div className="w-full md:w-1/2 xl:w-[35%] mb-10">
               <h3 className="text-[1.25rem] md:text-[1.5rem] xl:text-[1.8rem] 2xl:text-[2rem] leading-[2.6rem] font-semibold mb-4 md:mb-8">
                 Ingredients with Lifting Effect
               </h3>
@@ -72,8 +69,7 @@ export default function ProductComponent() {
               </ul>
             </div>
 
-             <div className="w-full md:w-1/2 lg:w-[48%] mb-10">
-
+            <div className="w-full md:w-1/2 lg:w-[48%] mb-10">
               <h3 className="text-[1.25rem] md:text-[1.5rem] xl:text-[1.8rem] 2xl:text-[2rem] leading-[2.6rem] font-semibold mb-4 md:mb-8">
                 Ingredients with Nourishing & Protective Action
               </h3>
@@ -86,7 +82,6 @@ export default function ProductComponent() {
                 </li>
               </ul>
             </div>
-
           </div>
         </div>
       </div>

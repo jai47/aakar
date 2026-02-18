@@ -1,5 +1,6 @@
 'use client'
 import React from 'react'
+import Image from 'next/image'
 import clsx from 'clsx'
 import { useState } from 'react'
 
@@ -15,27 +16,29 @@ const KeyBenefits: React.FC = () => {
     {
       id: 1,
       title: 'Acts as a second skin for perfect adhesion',
-      icon: <img src="/p1.png" alt="Sovereign AI" className="w-6 h-6" />,
+      icon: <Image src="/p1.png" alt="Sovereign AI" width={24} height={24} className="w-6 h-6" />,
     },
     {
       id: 2,
       title: 'Enhances deep conveyance of active ingredients',
-      icon: <img src="/p3.png" alt="GPU Efficiency" className="w-6 h-6" />,
+      icon: <Image src="/p3.png" alt="GPU Efficiency" width={24} height={24} className="w-6 h-6" />,
     },
     {
       id: 3,
       title: 'Regenerates and protects the skin barrier',
-      icon: <img src="/p2.png" alt="Multi-Cloud Freedom" className="w-6 h-6" />,
+      icon: (
+        <Image src="/p2.png" alt="Multi-Cloud Freedom" width={24} height={24} className="w-6 h-6" />
+      ),
     },
     {
       id: 4,
       title: 'Supports hydration, lifting, and nourishment',
-      icon: <img src="/p4.png" alt="Edge Readiness" className="w-6 h-6" />,
+      icon: <Image src="/p4.png" alt="Edge Readiness" width={24} height={24} className="w-6 h-6" />,
     },
     {
       id: 5,
       title: 'Ideal for post-procedure skin optimisation',
-      icon: <img src="/p4.png" alt="Edge Readiness" className="w-6 h-6" />,
+      icon: <Image src="/p4.png" alt="Edge Readiness" width={24} height={24} className="w-6 h-6" />,
     },
   ]
 

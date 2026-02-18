@@ -61,6 +61,7 @@ export const ScienceSectionBlock: React.FC<Props> = ({
           {/* Right Image */}
           <div className="w-full lg:w-[48%] xl:w-[50%] xl:m-0 xl:my-4 2xl:m-0">
             <div className="relative w-full h-full">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
               <img src={imageUrl} alt="Science" className="w-full h-full rounded-lg" />
             </div>
           </div>

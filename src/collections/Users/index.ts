@@ -6,7 +6,8 @@ import { isAdmin } from '../../access/isAdmin'
 export const Users: CollectionConfig = {
   slug: 'users',
   access: {
-    admin: isAdmin,
+    admin: ({ req }: { req: import('payload').PayloadRequest }) =>
+      Boolean(req.user?.role === 'admin'),
     create: isAdmin,
     delete: isAdmin,
     read: authenticated,

@@ -33,6 +33,7 @@ export const UnseenSectionBlock: React.FC<Props> = ({ heading, solutions = [] })
                 <div className="w-full flex items-center justify-center">
                   <div className="relative w-full h-full overflow-hidden">
                     {imageUrl && (
+                      // eslint-disable-next-line @next/next/no-img-element
                       <img
                         src={imageUrl}
                         alt={item.title}

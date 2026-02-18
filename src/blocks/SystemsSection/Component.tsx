@@ -76,6 +76,7 @@ export const SystemsSectionBlock: React.FC<Props> = ({ heading, systems = [] }) 
               <div className="flex flex-col w-full">
                 <div className="relative w-[18.125rem] h-[20.875rem] sm:w-[17.375rem] sm:h-[19.875rem] md:w-[20rem] md:h-[22.875rem] lg:w-[19.25rem] lg:h-[22.875rem] xl:w-[418px] xl:h-[450px] 2xl:w-[478px] 2xl:h-[510px] aspect-[3/4] rounded-xl overflow-hidden bg-black group">
                   {imageUrl && (
+                    // eslint-disable-next-line @next/next/no-img-element
                     <img
                       src={imageUrl}
                       alt={item.title}
@@ -83,6 +84,7 @@ export const SystemsSectionBlock: React.FC<Props> = ({ heading, systems = [] }) 
                     />
                   )}
                   {hoverImageUrl && (
+                    // eslint-disable-next-line @next/next/no-img-element
                     <img
                       src={hoverImageUrl}
                       alt={item.title}

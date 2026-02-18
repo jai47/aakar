@@ -1,8 +1,6 @@
 'use client'
 
-import Image from 'next/image'
-
-const highlights = [
+const _highlights = [
   {
     id: 1,
     icon: '/Product-icon1.png',
@@ -46,25 +44,24 @@ export default function ProductComponent() {
                       Low Molecular Weight Hyaluronic Acid – supports hydration and skin smoothness
                     </li>
                     <li className="capitalize font-normal transition-colors text-[1rem] md:text-[1.125rem]  2xl:text-[1.4rem] leading-[3rem]">
-                    Polynucleotides – support skin structure and regeneration
+                      Polynucleotides – support skin structure and regeneration
                     </li>
                     <li className="capitalize font-normal transition-colors text-[1rem] md:text-[1.125rem]  2xl:text-[1.4rem] leading-[3rem]">
-                     Biomimetic Peptides – contribute to anti-ageing and lifting effect
+                      Biomimetic Peptides – contribute to anti-ageing and lifting effect
                     </li>
                     <li className="capitalize font-normal transition-colors text-[1rem] md:text-[1.125rem]  2xl:text-[1.4rem] leading-[3rem]">
-                    Fractionated Snail Slime – supports skin repair and conditioning
+                      Fractionated Snail Slime – supports skin repair and conditioning
                     </li>
                     <li className="capitalize font-normal transition-colors text-[1rem] md:text-[1.125rem]  2xl:text-[1.4rem] leading-[3rem]">
-                    Colloidal Gold – enhances peptide efficacy and skin vitality
+                      Colloidal Gold – enhances peptide efficacy and skin vitality
                     </li>
                     <li className="capitalize font-normal transition-colors text-[1rem] md:text-[1.125rem]  2xl:text-[1.4rem] leading-[3rem]">
-                    Synthetic Exosomal Structures – enable controlled delivery of actives
+                      Synthetic Exosomal Structures – enable controlled delivery of actives
                     </li>
                   </ul>
                 </div>
               </div>
             </div>
-            
           </div>
         </div>
       </div>

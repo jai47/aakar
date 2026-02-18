@@ -90,6 +90,7 @@ export const ClinicalSectionBlock: React.FC<Props> = ({ heading, articles = [] }
 
                   <div className="relative w-full">
                     {imageUrl && (
+                      // eslint-disable-next-line @next/next/no-img-element
                       <img
                         src={imageUrl}
                         alt={item.title}

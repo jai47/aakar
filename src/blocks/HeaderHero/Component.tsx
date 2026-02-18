@@ -76,6 +76,7 @@ export const HeaderHeroBlock: React.FC<Props> = ({
           {/* Logo */}
           <div className="flex items-center">
             <Link href="/">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src={logoUrl}
                 alt="Logo"

@@ -1,8 +1,6 @@
 'use client'
 
-import Image from 'next/image'
-
-const highlights = [
+const _highlights = [
   {
     id: 1,
     icon: '/Product-icon1.png',

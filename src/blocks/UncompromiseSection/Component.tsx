@@ -20,6 +20,7 @@ export const UncompromiseSectionBlock: React.FC<Props> = ({ heading, features = 
           {/* Left Side: Product Image */}
           <div className="relative flex justify-center items-center min-w-full lg:min-w-0 snap-start">
             <div className="img-static absolute bg-gray-50 rounded-full blur-3xl opacity-30 -z-10 transform translate-x-10 translate-y-10"></div>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src={imageUrl}
               alt="Product"
